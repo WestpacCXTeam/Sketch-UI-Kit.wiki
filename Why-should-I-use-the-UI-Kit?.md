@@ -1,5 +1,3 @@
-# Why should I use the UI Kit?
-
 ## Here's a few reasons:
 
 1. Each element corresponds exactly to the element in the GUI
