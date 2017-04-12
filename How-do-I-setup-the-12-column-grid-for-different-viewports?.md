@@ -9,7 +9,7 @@ The best way to achieve this for any viewport size is...
 1. Download the Chrome plugin called [OSX Resizer](https://chrome.google.com/webstore/search/OSX%20resizer?hl=en)
 2. Open Chrome and go to a [GUI demo page](https://gel.westpacgroup.com.au/GUI/WBC/examples/tabcordions/4.1.0/ex8/demo/?v=0.2.0)
 3. Click the OSX Resizer button in the toolbar. This will open the demo page in little window with no browser buttons etc.
-3. Resize the browser window to your desired viewport size. This will show you exactly how the 12 column grid will respond at this size.
+3. Resize the little browser window to your desired viewport size. This will show you exactly how the 12 column grid will respond at this size.
 4. Measure the column and margin widths then enter the values into Sketch's Layout settings.
 
 Done!
