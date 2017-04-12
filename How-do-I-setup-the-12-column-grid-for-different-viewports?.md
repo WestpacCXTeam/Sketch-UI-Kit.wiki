@@ -10,11 +10,11 @@ The best way to achieve this for any viewport size is...
 2. Open Chrome and go to a [GUI demo page](https://gel.westpacgroup.com.au/GUI/WBC/examples/tabcordions/4.1.0/ex8/demo/?v=0.2.0)
 3. Click the OSX Resizer button in the toolbar. This will open the demo page in little window with no browser buttons etc.
 3. Resize the browser window to your desired viewport size. This will show you exactly how the 12 column grid will respond at this size.
-4. Measure the column widths and and offsets etc and enter them into your Sketch layout settings.
+4. Measure the column and margin widths then enter the values into Sketch's Layout settings.
 
 Done!
 
-Here's a screen grab showing the demo page at 375dp wide. All Paul needs to do is measure the column widths and margins and enter the values into the Layout settings in his sketch file.
+Here's a screen grab showing the demo page at 375dp wide. All Paul needs to do is measure the column and margin widths then enter the values into Sketch's Layout settings.
 
 ![Demo page screen grab](http://smashingmedia.com/clients/Westpac/github-wiki-images/GUI-Demo-375dp.png)
 
