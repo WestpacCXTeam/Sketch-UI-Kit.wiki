@@ -1,6 +1,4 @@
-# Setting up the 12 column grid for different viewports
-
-## So here's the story...
+# So here's the story...
 
 Paul recently had to design some screens for a prototype he was building. He wanted the prototype to run on his iPhone 6 so he added the iPhone 6 artboard to his document - Awesome! This gave Paul the correct viewport size for iPhone 6 (375dp) however it didn't show the GUI's 12 column responsive grid. So Paul has no way of knowing how to layout his screens.
 
