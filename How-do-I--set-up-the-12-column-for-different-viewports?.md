@@ -1,4 +1,4 @@
-# Setting up the 12 column grid for various viewports
+# Setting up the 12 column grid for different viewports
 
 ## So here's the story...
 
